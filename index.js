@@ -138,14 +138,24 @@
 // getAllCountry();
 
 // fetching Data using then and catch
-fetch("https://restcountries.com/v3.1/name/india")
-.then((response)=>{
-      return  response.json()
-}).then(function(data){
-    console.log(data)
+// fetch("https://restcountries.com/v3.1/name/india")
+// .then((response)=>{
+//       return  response.json()
+// }).then(function(data){
+//     console.log(data)
 
-}).catch(function(error){
-    console.log(error)
-})
+// }).catch(function(error){
+//     console.log(error)
+// })
 
+function x(){
+   
+    for(let i=1;i<=10;i++){
+        setTimeout(()=>{
+     console.log(i)
+        },i*1000)
+    }
+    console.log("learn")
+}
+x()
 
